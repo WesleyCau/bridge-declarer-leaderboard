@@ -6,19 +6,207 @@
     <meta name="color-scheme" content="light dark" />
     <meta name="theme-color" content="#f4f6f8" media="(prefers-color-scheme: light)" />
     <meta name="theme-color" content="#0f1419" media="(prefers-color-scheme: dark)" />
+    <meta name="description" content="Three bridge tools in one place: a double dummy solver, a suit combination calculator, and a board dealer with an opening-lead analyser. Plus a bidding database built from World and European championship auctions." />
+    <!-- The Dealer lived here until 2026-11-29: forward its shared links (#s=...) -->
+    <script>if(/[#&]s=/.test(location.hash))location.replace('dealer.html'+location.hash);</script>
     <script>try{var t=localStorage.getItem('wb-theme');if(t==='light'||t==='dark')document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
     <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
-    <title>Dealer: Bridge Deal Generator | WesBridge</title>
-    <script type="module" crossorigin src="./assets/main-DtUumrhk.js"></script>
+    <title>WesBridge: Bridge Tools in One Place</title>
+    <script type="module" crossorigin src="./assets/home-E6VKqtFy.js"></script>
     <link rel="modulepreload" crossorigin href="./assets/modulepreload-polyfill-B5Qt9EMX.js">
-    <link rel="modulepreload" crossorigin href="./assets/nav-DJY07QyR.js">
-    <link rel="modulepreload" crossorigin href="./assets/format-LQNg4EMH.js">
-    <link rel="modulepreload" crossorigin href="./assets/shareState-DAM4sPu4.js">
-    <link rel="modulepreload" crossorigin href="./assets/ddPool-6JvZWYmg.js">
-    <link rel="stylesheet" crossorigin href="./assets/nav-BU2efPUu.css">
-    <link rel="stylesheet" crossorigin href="./assets/main-CoyMATRp.css">
+    <link rel="modulepreload" crossorigin href="./assets/nav-OSumq2VU.js">
+    <link rel="stylesheet" crossorigin href="./assets/nav-XUgi0xUn.css">
+    <link rel="stylesheet" crossorigin href="./assets/home-Jn_U_pAW.css">
   </head>
-  <body>
-    <div id="app"></div>
+  <body class="home">
+    <main id="app" class="home-app">
+      <!-- Hero -->
+      <section class="hero">
+        <div class="hero-bg" aria-hidden="true"></div>
+        <div class="wrap hero-grid">
+          <div class="hero-copy">
+            <p class="eyebrow">
+              <span class="eyebrow-pips" aria-hidden="true"><span class="ps">♠</span><span class="ph">♥</span><span class="pd">♦</span><span class="pc">♣</span></span>
+              Free, built with AI, all in one place
+            </p>
+            <h1 class="hero-title">The tools every bridge player reaches for, <span class="grad">in one place.</span></h1>
+            <p class="hero-lede">
+              A double dummy solver, a suit combination calculator, and a board dealer with an opening-lead analyser.
+              Three everyday tools, built with AI and running right in your browser.
+            </p>
+            <div class="hero-cta">
+              <a class="cta cta--primary" href="./analyze.html">Open the DD Solver <span aria-hidden="true">→</span></a>
+              <a class="cta cta--ghost" href="#tools">See all three tools</a>
+            </div>
+            <ul class="hero-points" aria-label="At a glance">
+              <li>No install, no sign-up</li>
+              <li>Solving runs on your device</li>
+              <li>Four-colour cards, light and dark</li>
+            </ul>
+          </div>
+          <div class="hero-art" id="hero-art"></div>
+        </div>
+      </section>
+
+      <!-- The three main tools -->
+      <section class="tools" id="tools" aria-labelledby="tools-h">
+        <div class="wrap">
+          <header class="sec-head" data-reveal>
+            <p class="kicker">The big three</p>
+            <h2 id="tools-h">Solve it, count it, deal it</h2>
+            <p class="sec-lede">The three tools bridge players use most, hosted together so a hand can move from one to the next.</p>
+          </header>
+
+          <div class="trio">
+            <a class="tool" href="./analyze.html" data-reveal>
+              <span class="tool-icon t-s" aria-hidden="true">♠</span>
+              <p class="tool-kicker">Analyse</p>
+              <h3>Double Dummy Solver</h3>
+              <p>Type a deal in, pick the cards from a deck, or paste a PBN or BBO LIN record. Then play it out card by card: every playable card shows the tricks its side ends up with.</p>
+              <div class="tool-art dd-art" id="dd-art" aria-hidden="true"></div>
+              <ul class="tool-list"><li>Play it out, or step through the best line</li><li>Undo, redo and share a link</li><li>Rows, fanned or stacked hands</li></ul>
+              <span class="tool-go">Open the solver <span aria-hidden="true">→</span></span>
+            </a>
+
+            <a class="tool tool--odds" href="./odds.html" data-reveal>
+              <span class="tool-icon t-h" aria-hidden="true">♥</span>
+              <p class="tool-kicker">Calculate</p>
+              <h3>Suit Combination Calculator</h3>
+              <p>The chance of every break in a suit, a priori or adjusted for vacant spaces, and where a missing card is likely to sit.</p>
+              <div class="tool-art odds-art" aria-hidden="true">
+                <small>Five cards missing</small>
+                <div class="ob"><span>3-2</span><i style="--w:67.83%"></i><b>67.8%</b></div>
+                <div class="ob"><span>4-1</span><i style="--w:28.26%"></i><b>28.3%</b></div>
+                <div class="ob"><span>5-0</span><i style="--w:3.91%"></i><b>3.9%</b></div>
+              </div>
+              <ul class="tool-list"><li>Every split, both ways round</li><li>Vacant spaces after the bidding</li><li>Where a specific card lies</li></ul>
+              <span class="tool-go">Work out the odds <span aria-hidden="true">→</span></span>
+            </a>
+
+            <a class="tool" href="./dealer.html" data-reveal>
+              <span class="tool-icon t-d" aria-hidden="true">♦</span>
+              <p class="tool-kicker">Deal and lead</p>
+              <h3>Board Dealer &amp; Lead Analyser</h3>
+              <p>Deal hands to order by points, shape or a filter you write, solve them double dummy, and find which opening lead works best across hundreds of deals.</p>
+              <div class="tool-art dealer-art" aria-hidden="true">
+                <code>hcp in 15..17 and spades &gt;= 5</code>
+                <div class="deal-chips"><span>Deal 500</span><span>Solve DD</span><span>Rank the leads</span></div>
+              </div>
+              <ul class="tool-list"><li>Points, shape and a filter language</li><li>Seeded links reproduce the same deals</li><li>Export to PBN or text</li></ul>
+              <span class="tool-go">Deal some hands <span aria-hidden="true">→</span></span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Championship data -->
+      <section class="data" aria-labelledby="data-h">
+        <div class="wrap data-grid">
+          <div class="data-copy" data-reveal>
+            <p class="kicker">Also on WesBridge</p>
+            <h2 id="data-h">Championship bidding, call by call</h2>
+            <p>
+              Tablets at the table changed what championships leave behind. Paper scoring kept little more than the contract and the
+              result; the tablets now record every call at every table, and the World and European championship results sites publish them.
+            </p>
+            <p>
+              WesBridge gathers those auctions, solves each deal double dummy, and turns them into a bidding database: how the
+              world's strongest fields open, respond and compete with each kind of hand, and which opening wins head to head.
+              The World Champs leaderboards rank declarers and defenders from the same events.
+            </p>
+            <div class="data-stats">
+              <div><b data-count="555232">555,232</b><span>table results</span></div>
+              <div><b data-count="166692">166,692</b><span>full auctions</span></div>
+              <div><b data-count="34133">34,133</b><span>deals solved double dummy</span></div>
+            </div>
+            <div class="hero-cta">
+              <a class="cta cta--primary" href="./bidding.html">Explore the Bid Database <span aria-hidden="true">→</span></a>
+              <a class="cta cta--ghost" href="/wc/">World Champs Leaderboards <span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+
+          <div class="events" data-reveal>
+            <h3>Auctions from</h3>
+            <div class="ev-group">
+              <p class="ev-org"><span class="ev-badge">WBF</span> World championships</p>
+              <ul>
+                <li><b>World Team Championships, Herning 2025</b><span>Bermuda Bowl, Venice Cup, d'Orsi Trophy, Wuhan Cup</span></li>
+                <li><b>World Transnational Open Teams, Herning 2025</b></li>
+                <li><b>World Team Championships, Marrakech 2023</b><span>Part of the event</span></li>
+              </ul>
+            </div>
+            <div class="ev-group">
+              <p class="ev-org"><span class="ev-badge">EBL</span> European championships</p>
+              <ul>
+                <li><b>European Team Championships, Riga 2026</b><span>Open, Women, Seniors, Mixed</span></li>
+                <li><b>European Team Championships, Herning 2024</b><span>Open, Women, Seniors, Mixed</span></li>
+                <li><b>European Transnational Open Teams</b><span>Strasbourg 2023, Prague 2026</span></li>
+              </ul>
+            </div>
+            <div class="ev-group">
+              <p class="ev-org"><span class="ev-badge">USA</span> North American knockouts</p>
+              <ul>
+                <li><b>Spingold, Vanderbilt and Soloway</b><span>2015 to 2025, from BBO vugraph</span></li>
+                <li><b>United States Bridge Championship 2026</b></li>
+              </ul>
+            </div>
+            <p class="ev-note">Contracts and results go back further: 46 events from 2012 on.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- WesBot: work in progress -->
+      <section class="bot" aria-labelledby="bot-h">
+        <div class="wrap">
+          <a class="tool tool--bot" href="https://play.wesbridge.net" data-reveal>
+            <div class="bot-copy">
+              <span class="tool-icon t-bot" aria-hidden="true">♠♥</span>
+              <div>
+                <p class="tool-kicker">Play <span class="wip">Work in progress</span></p>
+                <h3 id="bot-h">WesBot: Play &amp; Bid</h3>
+                <p>A practice table for bidding and playing hands against a bot. WesBot is still being built, so expect rough edges and frequent changes.</p>
+              </div>
+            </div>
+            <span class="cta cta--light">Try the beta <span aria-hidden="true">↗</span></span>
+          </a>
+        </div>
+      </section>
+
+      <!-- Principles -->
+      <section class="pillars" aria-label="About WesBridge">
+        <div class="wrap pillars-grid">
+          <div class="pillar" data-reveal>
+            <span class="pillar-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3l1.8 4.6L18.5 9l-4.7 1.4L12 15l-1.8-4.6L5.5 9l4.7-1.4z"/><path d="M18.5 15.5l.8 2 2 .8-2 .8-.8 2-.8-2-2-.8 2-.8z"/></svg></span>
+            <h3>Built with AI</h3>
+            <p>Designed and written with AI, which is what makes it possible to build and host all of these tools together, and to keep improving them.</p>
+          </div>
+          <div class="pillar" data-reveal>
+            <span class="pillar-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg></span>
+            <h3>Fast and private</h3>
+            <p>Imports, dealing and solving all run in your browser, so the hands you enter stay on your device.</p>
+          </div>
+          <div class="pillar" data-reveal>
+            <span class="pillar-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="11" height="15" rx="2"/><path d="M14 7.5 19.2 9a2 2 0 0 1 1.4 2.5l-3 10a2 2 0 0 1-2.4 1.4L12 22"/><path d="M8.5 10.5c-1.2 1-2 1.8-2 2.8a1.3 1.3 0 0 0 2 1.1 1.3 1.3 0 0 0 2-1.1c0-1-.8-1.8-2-2.8z"/></svg></span>
+            <h3>Made for players</h3>
+            <p>Four-colour cards, light and dark themes, keyboard shortcuts, and links you can send to a partner.</p>
+          </div>
+        </div>
+      </section>
+
+      <footer class="home-foot">
+        <div class="wrap foot-inner">
+          <p class="foot-brand"><span class="foot-pips" aria-hidden="true"><span class="ps">♠</span><span class="ph">♥</span><span class="pd">♦</span><span class="pc">♣</span></span><span class="foot-name">Wes<span>Bridge</span></span></p>
+          <nav class="foot-links" aria-label="Tools">
+            <a href="./analyze.html">DD Solver</a>
+            <a href="./odds.html">Suit Odds</a>
+            <a href="./dealer.html">Dealer</a>
+            <a href="./bidding.html">Bid DB</a>
+            <a href="/wc/">WesRank</a>
+            <a href="https://play.wesbridge.net">WesBot</a>
+          </nav>
+          <p class="foot-note">Championship records from the WBF, the EBL, the USBF and BBO vugraph archives. Built with AI.</p>
+        </div>
+      </footer>
+    </main>
   </body>
 </html>
