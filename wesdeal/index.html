@@ -12,11 +12,11 @@
     <script>try{var t=localStorage.getItem('wb-theme');if(t==='light'||t==='dark')document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
     <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
     <title>WesBridge: Bridge Tools in One Place</title>
-    <script type="module" crossorigin src="./assets/home-mM_8BuP2.js"></script>
+    <script type="module" crossorigin src="./assets/home-5aWZx3-Z.js"></script>
     <link rel="modulepreload" crossorigin href="./assets/modulepreload-polyfill-B5Qt9EMX.js">
-    <link rel="modulepreload" crossorigin href="./assets/nav-BYRKExuc.js">
-    <link rel="stylesheet" crossorigin href="./assets/nav-_HY8lPyH.css">
-    <link rel="stylesheet" crossorigin href="./assets/home-DrMulILE.css">
+    <link rel="modulepreload" crossorigin href="./assets/nav-BkCozAT-.js">
+    <link rel="stylesheet" crossorigin href="./assets/nav-BXRYo4DH.css">
+    <link rel="stylesheet" crossorigin href="./assets/home-BdZ2ZLnb.css">
   </head>
   <body class="home">
     <main id="app" class="home-app">
@@ -27,12 +27,11 @@
           <div class="hero-copy">
             <p class="eyebrow">
               <span class="eyebrow-pips" aria-hidden="true"><span class="ps">♠</span><span class="ph">♥</span><span class="pd">♦</span><span class="pc">♣</span></span>
-              Free, built with AI, all in one place
+              Free, built by one bridge player using AI
             </p>
-            <h1 class="hero-title">The tools every bridge player reaches for, <span class="grad">in one place.</span></h1>
+            <h1 class="hero-title">Win the post-mortem <span class="grad">with maths.</span></h1>
             <p class="hero-lede">
-              A double dummy solver, a suit combination calculator, and a board dealer with an opening-lead analyser.
-              Three everyday tools, running right in your browser.
+              A double dummy solver, a suit odds calculator and a dealer that ranks opening leads. Hindsight, now free in your browser.
             </p>
             <div class="hero-cta">
               <a class="cta cta--primary" href="./analyze.html">Open the DD Solver <span aria-hidden="true">→</span></a>
@@ -41,7 +40,6 @@
             <ul class="hero-points" aria-label="At a glance">
               <li>No install, no sign-up</li>
               <li>Solving runs on your device</li>
-              <li>Four-colour cards, light and dark</li>
             </ul>
           </div>
           <div class="hero-art" id="hero-art"></div>
@@ -52,9 +50,7 @@
       <section class="tools" id="tools" aria-labelledby="tools-h">
         <div class="wrap">
           <header class="sec-head" data-reveal>
-            <p class="kicker">The big three</p>
-            <h2 id="tools-h">Solve it, count it, deal it</h2>
-            <p class="sec-lede">The three tools bridge players use most, hosted together so a hand can move from one to the next.</p>
+            <h2 id="tools-h">Three essential bridge tools, hosted together.</h2>
           </header>
 
           <div class="trio">
@@ -62,9 +58,9 @@
               <span class="tool-icon t-s" aria-hidden="true">♠</span>
               <p class="tool-kicker">Analyse</p>
               <h3>Double Dummy Solver</h3>
-              <p>Type a deal in, pick the cards from a deck, or paste a PBN or BBO LIN record. Then play it out card by card: every playable card shows the tricks its side ends up with.</p>
+              <p>Type a deal in, pick the cards or import a hand record. Then play it out card by card with double dummy accuracy.</p>
               <div class="tool-art dd-art" id="dd-art" aria-hidden="true"></div>
-              <ul class="tool-list"><li>Play it out, or step through the best line</li><li>Undo, redo and share a link</li><li>Rows, fanned or stacked hands</li></ul>
+              <ul class="tool-list"><li>Undo, redo and share a link</li><li>Rows, fanned or stacked hands</li></ul>
               <span class="tool-go">Open the solver <span aria-hidden="true">→</span></span>
             </a>
 
@@ -72,7 +68,7 @@
               <span class="tool-icon t-h" aria-hidden="true">♥</span>
               <p class="tool-kicker">Calculate</p>
               <h3>Suit Combination Calculator</h3>
-              <p>The chance of every break in a suit, a priori or adjusted for vacant spaces, and where a missing card is likely to sit.</p>
+              <p>The chance of every break in a suit, a priori or adjusted for vacant spaces.</p>
               <div class="tool-art odds-art" aria-hidden="true">
                 <small>Five cards missing</small>
                 <div class="ob"><span>3-2</span><i style="--w:67.83%"></i><b>67.8%</b></div>
@@ -87,7 +83,7 @@
               <span class="tool-icon t-d" aria-hidden="true">♦</span>
               <p class="tool-kicker">Deal and lead</p>
               <h3>Board Dealer &amp; Lead Analyser</h3>
-              <p>Deal hands to order by points, shape or a filter you write, solve them double dummy, and find which opening lead works best across hundreds of deals.</p>
+              <p>Deal hands by points, shape or your own filter, solve them double dummy, and find the best lead (or justify the overbid).</p>
               <div class="tool-art dealer-art" aria-hidden="true">
                 <code>hcp in 15..17 and spades &gt;= 5</code>
                 <div class="deal-chips"><span>Deal 500</span><span>Solve DD</span><span>Rank the leads</span></div>
@@ -158,28 +154,23 @@
       <!-- WesBot: work in progress -->
       <section class="bot" aria-labelledby="bot-h">
         <div class="wrap">
-          <a class="tool tool--bot" href="https://play.wesbridge.net" data-reveal>
+          <div class="tool tool--bot" data-reveal>
             <div class="bot-copy">
               <span class="tool-icon t-bot" aria-hidden="true">♠♥</span>
               <div>
                 <p class="tool-kicker">Play <span class="wip">Work in progress</span></p>
                 <h3 id="bot-h">WesBot: Play &amp; Bid</h3>
-                <p>A practice table for bidding and playing hands against a bot. WesBot is still being built, so expect rough edges and frequent changes.</p>
+                <p>A practice table for bidding and playing hands against a bot. WesBot is still being built and will open here when it is ready.</p>
               </div>
             </div>
-            <span class="cta cta--light">Try the beta <span aria-hidden="true">↗</span></span>
-          </a>
+            <span class="cta cta--light cta--static">Coming soon</span>
+          </div>
         </div>
       </section>
 
       <!-- Principles -->
       <section class="pillars" aria-label="About WesBridge">
         <div class="wrap pillars-grid">
-          <div class="pillar" data-reveal>
-            <span class="pillar-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3l1.8 4.6L18.5 9l-4.7 1.4L12 15l-1.8-4.6L5.5 9l4.7-1.4z"/><path d="M18.5 15.5l.8 2 2 .8-2 .8-.8 2-.8-2-2-.8 2-.8z"/></svg></span>
-            <h3>Built with AI</h3>
-            <p>Designed and written with AI, which is what makes it possible to build and host all of these tools together, and to keep improving them.</p>
-          </div>
           <div class="pillar" data-reveal>
             <span class="pillar-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg></span>
             <h3>Fast and private</h3>
@@ -189,6 +180,11 @@
             <span class="pillar-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="11" height="15" rx="2"/><path d="M14 7.5 19.2 9a2 2 0 0 1 1.4 2.5l-3 10a2 2 0 0 1-2.4 1.4L12 22"/><path d="M8.5 10.5c-1.2 1-2 1.8-2 2.8a1.3 1.3 0 0 0 2 1.1 1.3 1.3 0 0 0 2-1.1c0-1-.8-1.8-2-2.8z"/></svg></span>
             <h3>Made for players</h3>
             <p>Four-colour cards, light and dark themes, keyboard shortcuts, and links you can send to a partner.</p>
+          </div>
+          <div class="pillar" data-reveal>
+            <span class="pillar-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/><path d="M8 9.5h8M8 12.5h5"/></svg></span>
+            <h3>Constructive feedback appreciated</h3>
+            <p>Found a bug, or a hand the solver got wrong? (It didn't.) <a href="./feedback.html">Tell us</a> what to fix or build next.</p>
           </div>
         </div>
       </section>
