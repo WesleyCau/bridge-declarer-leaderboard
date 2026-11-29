@@ -9,10 +9,12 @@
 <meta property="og:description" content="Four-facet defensive analysis of every partnership at the 2022 World Bridge Championships (Salsomaggiore), split by opening leader.">
 <meta property="og:type" content="website">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%83%8F%3C/text%3E%3C/svg%3E">
+<script>try{var t=localStorage.getItem('wb-theme');if(t==='light'||t==='dark')document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
+<script src="/wesdeal/site-header.js" defer></script>
 <style>
 .site{display:flex;align-items:stretch;max-width:1180px;margin:0 auto}
 .side{width:130px;flex:none;border-right:1px solid var(--line)}
-.side-in{position:sticky;top:0;padding:16px 10px 24px 14px;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif}
+.side-dd{position:sticky;top:var(--wb-header-h,0px)}.side-dd>summary{display:none}.side-in{padding:16px 10px 24px 14px;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif}
 .side a{text-decoration:none;display:block}
 .s-home{color:var(--accent);font-weight:700;font-size:12.5px;margin-bottom:12px}
 .s-career{color:var(--accent);font-weight:700;font-size:13px;padding:4px 8px;border-radius:7px;margin-bottom:6px}
@@ -27,25 +29,31 @@
 @media(max-width:680px){
   .site{display:block}
   .side{width:auto;border-right:none;border-bottom:1px solid var(--line)}
-  .side-in{position:static;padding:10px 14px;display:flex;flex-wrap:wrap;gap:3px 14px;align-items:baseline}
-  .s-home,.s-career{margin:0}
+  .side-dd{position:static}
+  .side-dd>summary{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:48px;padding:0 16px;cursor:pointer;list-style:none;font:600 14px/1.2 -apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;color:var(--ink)}
+  .side-dd>summary::-webkit-details-marker{display:none}
+  .side-dd>summary b{color:var(--accent)}
+  .side-dd>summary::after{content:'\25BE';color:var(--mut)}
+  .side-dd[open]>summary::after{content:'\25B4'}
+  .side-in{padding:2px 16px 14px;display:grid;grid-template-columns:auto 1fr 1fr;gap:6px 8px;align-items:center}
+  .s-career{grid-column:1/-1;margin:0;min-height:44px;display:flex;align-items:center}
   .s-rule{display:none}
-  .s-yr{display:inline-flex;align-items:baseline;gap:6px;margin:0}
-  .s-lab{margin:0}
-  .s-yr a{display:inline;padding:0 2px;border-left:none;line-height:1.4}
-  .s-yr a.on{border-left:none;text-decoration:underline}
+  .s-yr{display:contents}
+  .s-lab{margin:0 4px 0 0;font-size:12px}
+  .s-yr a{display:flex;align-items:center;justify-content:center;min-height:44px;padding:0 8px;border:1px solid var(--line);border-radius:8px;background:var(--surface);line-height:1.2}
+  .s-yr a.on{border-color:var(--accent);color:var(--accent)}
 }</style>
 </head>
 <body>
 <div class="site">
-<nav class="side"><div class="side-in"><a class="s-home" href="/wesdeal/"><span aria-hidden="true">◂</span> WesBridge</a><a class="s-career" href="./career.html">★ Career</a><div class="s-rule"></div><div class="s-yr"><span class="s-lab">2025</span><a class="" href="./">Declarer</a><a class="" href="./defenders.html">Defender</a></div><div class="s-yr"><span class="s-lab">2023</span><a class="" href="./declarer-2023.html">Declarer</a><a class="" href="./defenders-2023.html">Defender</a></div><div class="s-yr"><span class="s-lab">2022</span><a class="" href="./declarer-2022.html">Declarer</a><a class="on" href="./defenders-2022.html">Defender</a></div><div class="s-yr"><span class="s-lab">2019</span><a class="" href="./declarer-2019.html">Declarer</a><a class="" href="./defenders-2019.html">Defender</a></div><div class="s-yr"><span class="s-lab">2017</span><a class="" href="./declarer-2017.html">Declarer</a><a class="" href="./defenders-2017.html">Defender</a></div><div class="s-yr"><span class="s-lab">2015</span><a class="" href="./declarer-2015.html">Declarer</a><a class="" href="./defenders-2015.html">Defender</a></div><div class="s-yr"><span class="s-lab">2013</span><a class="" href="./declarer-2013.html">Declarer</a><a class="" href="./defenders-2013.html">Defender</a></div></div></nav>
-<main class="main">
+<nav class="side" aria-label="Leaderboards"><details class="side-dd" id="side-dd" open><summary><span>Leaderboard: <b>2022 Defender</b></span></summary><div class="side-in"><a class="s-career" href="./career.html">★ Career</a><div class="s-rule"></div><div class="s-yr"><span class="s-lab">2025</span><a class="" href="./">Declarer</a><a class="" href="./defenders.html">Defender</a></div><div class="s-yr"><span class="s-lab">2023</span><a class="" href="./declarer-2023.html">Declarer</a><a class="" href="./defenders-2023.html">Defender</a></div><div class="s-yr"><span class="s-lab">2022</span><a class="" href="./declarer-2022.html">Declarer</a><a class="on" href="./defenders-2022.html">Defender</a></div><div class="s-yr"><span class="s-lab">2019</span><a class="" href="./declarer-2019.html">Declarer</a><a class="" href="./defenders-2019.html">Defender</a></div><div class="s-yr"><span class="s-lab">2017</span><a class="" href="./declarer-2017.html">Declarer</a><a class="" href="./defenders-2017.html">Defender</a></div><div class="s-yr"><span class="s-lab">2015</span><a class="" href="./declarer-2015.html">Declarer</a><a class="" href="./defenders-2015.html">Defender</a></div><div class="s-yr"><span class="s-lab">2013</span><a class="" href="./declarer-2013.html">Declarer</a><a class="" href="./defenders-2013.html">Defender</a></div></div></details></nav><script>(function(){var d=document.getElementById('side-dd'),m=matchMedia('(max-width:680px)');function f(){d.open=!m.matches}f();m.addEventListener('change',f)})()</script>
+<main class="main" id="app">
 <style>
 :root{--bg:#fbfaf7;--surface:#fff;--surface2:#f1efe9;--ink:#1a1a1a;--mut:#6b6b6b;--line:#e3e0d8;
---good-rgb:22,132,74;--bad-rgb:190,54,44;--accent:#8a6d3b;--au-rgb:52,116,196;}
-@media (prefers-color-scheme:dark){:root{--bg:#14140f;--surface:#1d1d17;--surface2:#26261e;--ink:#ece9e1;--mut:#9a978c;--line:#33322a;--good-rgb:74,190,124;--bad-rgb:232,104,94;--accent:#c9a25f;--au-rgb:96,158,232;}}
-:root[data-theme=dark]{--bg:#14140f;--surface:#1d1d17;--surface2:#26261e;--ink:#ece9e1;--mut:#9a978c;--line:#33322a;--good-rgb:74,190,124;--bad-rgb:232,104,94;--accent:#c9a25f;--au-rgb:96,158,232;}
-:root[data-theme=light]{--bg:#fbfaf7;--surface:#fff;--surface2:#f1efe9;--ink:#1a1a1a;--mut:#6b6b6b;--line:#e3e0d8;--good-rgb:22,132,74;--bad-rgb:190,54,44;--accent:#8a6d3b;--au-rgb:52,116,196;}
+--good-rgb:22,132,74;--bad-rgb:190,54,44;--accent:#8a6d3b;--au-rgb:52,116,196;--on-accent:#fff;}
+@media (prefers-color-scheme:dark){:root{--bg:#14140f;--surface:#1d1d17;--surface2:#26261e;--ink:#ece9e1;--mut:#9a978c;--line:#33322a;--good-rgb:74,190,124;--bad-rgb:232,104,94;--accent:#c9a25f;--au-rgb:96,158,232;--on-accent:#14140f;}}
+:root[data-theme=dark]{--bg:#14140f;--surface:#1d1d17;--surface2:#26261e;--ink:#ece9e1;--mut:#9a978c;--line:#33322a;--good-rgb:74,190,124;--bad-rgb:232,104,94;--accent:#c9a25f;--au-rgb:96,158,232;--on-accent:#14140f;}
+:root[data-theme=light]{--bg:#fbfaf7;--surface:#fff;--surface2:#f1efe9;--ink:#1a1a1a;--mut:#6b6b6b;--line:#e3e0d8;--good-rgb:22,132,74;--bad-rgb:190,54,44;--accent:#8a6d3b;--au-rgb:52,116,196;--on-accent:#fff;}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased}
 .mono{font-family:"SF Mono",ui-monospace,Menlo,Consolas,monospace;font-variant-numeric:tabular-nums}
@@ -56,15 +64,15 @@ h1{font-size:clamp(22px,3vw,30px);margin:0 0 6px;letter-spacing:-.02em}
 .legend{margin:16px 0 6px;padding:14px 16px;background:var(--surface);border:1px solid var(--line);border-radius:12px;font-size:12.5px;color:var(--mut);line-height:1.75}
 .legend h2{font-size:11.5px;text-transform:uppercase;letter-spacing:.05em;color:var(--accent);margin:0 0 5px}
 .legend p{margin:0;font-size:12.5px;color:var(--mut)}.legend b{color:var(--ink)}
-.tabs{display:flex;gap:6px;flex-wrap:wrap;margin:20px 0 12px;position:sticky;top:0;background:var(--bg);padding:10px 0;z-index:5}
+.tabs{display:flex;gap:6px;flex-wrap:wrap;margin:20px 0 12px;position:sticky;top:var(--wb-header-h,0px);background:var(--bg);padding:10px 0;z-index:5}
 .tab{padding:7px 15px;border:1px solid var(--line);background:var(--surface);color:var(--mut);border-radius:20px;cursor:pointer;font-size:13.5px;font-weight:600}
-.tab.on{background:var(--accent);color:#fff;border-color:var(--accent)}
+.tab.on{background:var(--accent);color:var(--on-accent);border-color:var(--accent)}
 .toggle{display:flex;align-items:center;gap:0;margin:0 0 12px;flex-wrap:wrap}
 .toggle .tgl{font-size:11px;text-transform:uppercase;letter-spacing:.05em;color:var(--mut);margin-right:10px}
 .toggle .seg{cursor:pointer;font-size:12.5px;font-weight:600;padding:5px 12px;border:1px solid var(--line);color:var(--mut);background:var(--surface)}
 .toggle .seg:first-of-type{border-radius:16px 0 0 16px}
 .toggle .seg:last-of-type{border-radius:0 16px 16px 0;border-left:none}
-.toggle .seg.on{background:var(--accent);color:#fff;border-color:var(--accent)}
+.toggle .seg.on{background:var(--accent);color:var(--on-accent);border-color:var(--accent)}
 .count{color:var(--mut);font-size:12.5px;margin:0 0 8px}
 .scroll{max-height:70vh;overflow:auto;border:1px solid var(--line);border-radius:12px;background:var(--surface)}
 table{width:100%;border-collapse:collapse;font-size:12.5px;min-width:680px}
@@ -110,6 +118,15 @@ table.aud td.res{font-weight:700}table.aud td.res.pos{background:rgba(var(--good
 table.aud td.dim{color:var(--mut)}table.aud .gs{border-left:1px solid var(--line)}
 .recon{background:var(--surface2);border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin-top:12px;font-size:12.5px;line-height:1.9}
 .recon code{font-family:"SF Mono",ui-monospace,Menlo,Consolas,monospace;background:var(--surface);padding:1px 5px;border-radius:4px}.recon b{color:var(--ink)}
+
+@media(max-width:680px){
+  table:has(td.rk) thead th:first-child,td.rk{position:sticky;left:0;width:40px;min-width:40px;max-width:40px;background:var(--surface)}
+  table:has(td.rk) thead th:nth-child(2),td.nm{position:sticky;left:40px;max-width:120px;overflow:hidden;text-overflow:ellipsis;background:var(--surface);box-shadow:inset -1px 0 0 var(--line)}
+  table:has(td.rk) thead th:first-child,table:has(td.rk) thead th:nth-child(2){z-index:3}
+  td.rk,td.nm{z-index:1}
+  tr.hl td.rk,tr.hl td.nm{background:linear-gradient(rgba(var(--au-rgb),.12),rgba(var(--au-rgb),.12)),var(--surface)}
+  tr.hl td.nm{box-shadow:inset 3px 0 0 rgb(var(--au-rgb)),inset -1px 0 0 var(--line)}
+}
 </style>
 <div class="wrap">
  <h1>Defender leaderboard, 2022 World Championships</h1>
